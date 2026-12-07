@@ -1,0 +1,248 @@
+[
+  {
+    "ContainingType": "API.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Models.Auth.LoginRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "ActualizaFormaPagoPedido",
+    "RelativePath": "api/EntregasDomicilio/ActualizaFormaPagoPedido",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Models.EntregasDomicilio.FormasPagosDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "AsignaFormasPagoPedido",
+    "RelativePath": "api/EntregasDomicilio/AsignaFormasPagoPedido",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Models.EntregasDomicilio.RegistraFormaPagoPedido",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "BonosNC",
+    "RelativePath": "api/EntregasDomicilio/BonosNC",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cliente",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "DepositosDAF",
+    "RelativePath": "api/EntregasDomicilio/DepositosDAF",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cliente",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "FormasPagoPedido",
+    "RelativePath": "api/EntregasDomicilio/FormasPagoPedido",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdProgramacion",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "GetListPedidosEntregadosVT",
+    "RelativePath": "api/EntregasDomicilio/GetListPedidosEntregadosVT",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "ListadoChofer",
+    "RelativePath": "api/EntregasDomicilio/LisChofer",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "ListadoPedidos",
+    "RelativePath": "api/EntregasDomicilio/LisPedidos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "ListadoPedidosVT",
+    "RelativePath": "api/EntregasDomicilio/LisPedidosVT",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "NotaCreditoNC",
+    "RelativePath": "api/EntregasDomicilio/NotaCreditoNC",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cliente",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "PedidosConFormaPago",
+    "RelativePath": "api/EntregasDomicilio/PedidosConFormaPago",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fechaInicio",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaFin",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "pedido",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "PedidosEntregadosVT",
+    "RelativePath": "api/EntregasDomicilio/PedidosEntregadosVT",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "ReportePedidos",
+    "RelativePath": "api/EntregasDomicilio/PedidosReporte",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chofer",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fecha",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "GetPedidoVT2",
+    "RelativePath": "api/EntregasDomicilio/PedidoVT",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pedido",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "pfil",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.EntregasDomicilioController",
+    "Method": "ProgramarPedido",
+    "RelativePath": "api/EntregasDomicilio/ProgramarPedido",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Models.EntregasDomicilio.RegisterPedidoResponseDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

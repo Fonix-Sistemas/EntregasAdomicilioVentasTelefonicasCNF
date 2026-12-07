@@ -1,0 +1,533 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Auth/Login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/LisChofer": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/LisPedidos": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/PedidoVT": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "parameters": [
+          {
+            "name": "pedido",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pfil",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/ProgramarPedido": {
+      "post": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterPedidoResponseDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterPedidoResponseDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterPedidoResponseDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/PedidosConFormaPago": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "parameters": [
+          {
+            "name": "fechaInicio",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fechaFin",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pedido",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/PedidosReporte": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "parameters": [
+          {
+            "name": "chofer",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fecha",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/PedidosEntregadosVT": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/GetListPedidosEntregadosVT": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/BonosNC": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "parameters": [
+          {
+            "name": "cliente",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/NotaCreditoNC": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "parameters": [
+          {
+            "name": "cliente",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/DepositosDAF": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "parameters": [
+          {
+            "name": "cliente",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/LisPedidosVT": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/AsignaFormasPagoPedido": {
+      "post": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistraFormaPagoPedido"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistraFormaPagoPedido"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistraFormaPagoPedido"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/ActualizaFormaPagoPedido": {
+      "post": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FormasPagosDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FormasPagosDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/FormasPagosDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/EntregasDomicilio/FormasPagoPedido": {
+      "get": {
+        "tags": [
+          "EntregasDomicilio"
+        ],
+        "parameters": [
+          {
+            "name": "IdProgramacion",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "FormaPagos": {
+        "type": "object",
+        "properties": {
+          "id_forma_pago": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_programacion": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "id_folio_forma_pago": {
+            "type": "string",
+            "nullable": true
+          },
+          "clave": {
+            "type": "string",
+            "nullable": true
+          },
+          "monto": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "tipo": {
+            "type": "string",
+            "nullable": true
+          },
+          "usuario_solicita": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "FormasPagosDto": {
+        "type": "object",
+        "properties": {
+          "formasPagoLista": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FormaPagos"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginRequestDTO": {
+        "required": [
+          "password",
+          "username"
+        ],
+        "type": "object",
+        "properties": {
+          "username": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "password": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RegisterPedidoResponseDTO": {
+        "type": "object",
+        "properties": {
+          "pedido": {
+            "type": "string",
+            "nullable": true
+          },
+          "fecha_entrega": {
+            "type": "string",
+            "nullable": true
+          },
+          "chofer": {
+            "type": "string",
+            "nullable": true
+          },
+          "estatus": {
+            "type": "string",
+            "nullable": true
+          },
+          "total_a_facturar": {
+            "type": "string",
+            "nullable": true
+          },
+          "rubro": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RegistraFormaPagoPedido": {
+        "type": "object",
+        "properties": {
+          "pedido": {
+            "type": "string",
+            "nullable": true
+          },
+          "total_a_facturar": {
+            "type": "number",
+            "format": "double"
+          },
+          "forma_pago": {
+            "type": "string",
+            "nullable": true
+          },
+          "listMetodoPago": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/formas_pago"
+            },
+            "nullable": true
+          },
+          "usuario": {
+            "type": "string",
+            "nullable": true
+          },
+          "estatus": {
+            "type": "string",
+            "nullable": true
+          },
+          "rubro": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "formas_pago": {
+        "type": "object",
+        "properties": {
+          "id_folio_forma_pago": {
+            "type": "string",
+            "nullable": true
+          },
+          "descPlan": {
+            "type": "string",
+            "nullable": true
+          },
+          "monto": {
+            "type": "number",
+            "format": "double"
+          },
+          "tipo": {
+            "type": "string",
+            "nullable": true
+          },
+          "id_forma_pago": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

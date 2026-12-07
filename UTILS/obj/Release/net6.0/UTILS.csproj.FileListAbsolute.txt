@@ -1,0 +1,15 @@
+C:\Reme\EntregasADomicilioCNF\UTILS\bin\Release\net6.0\UTILS.deps.json
+C:\Reme\EntregasADomicilioCNF\UTILS\bin\Release\net6.0\UTILS.dll
+C:\Reme\EntregasADomicilioCNF\UTILS\bin\Release\net6.0\UTILS.pdb
+C:\Reme\EntregasADomicilioCNF\UTILS\bin\Release\net6.0\Models.dll
+C:\Reme\EntregasADomicilioCNF\UTILS\bin\Release\net6.0\Models.pdb
+C:\Reme\EntregasADomicilioCNF\UTILS\obj\Release\net6.0\UTILS.csproj.AssemblyReference.cache
+C:\Reme\EntregasADomicilioCNF\UTILS\obj\Release\net6.0\UTILS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Reme\EntregasADomicilioCNF\UTILS\obj\Release\net6.0\UTILS.AssemblyInfoInputs.cache
+C:\Reme\EntregasADomicilioCNF\UTILS\obj\Release\net6.0\UTILS.AssemblyInfo.cs
+C:\Reme\EntregasADomicilioCNF\UTILS\obj\Release\net6.0\UTILS.csproj.CoreCompileInputs.cache
+C:\Reme\EntregasADomicilioCNF\UTILS\obj\Release\net6.0\UTILS.csproj.Up2Date
+C:\Reme\EntregasADomicilioCNF\UTILS\obj\Release\net6.0\UTILS.dll
+C:\Reme\EntregasADomicilioCNF\UTILS\obj\Release\net6.0\refint\UTILS.dll
+C:\Reme\EntregasADomicilioCNF\UTILS\obj\Release\net6.0\UTILS.pdb
+C:\Reme\EntregasADomicilioCNF\UTILS\obj\Release\net6.0\ref\UTILS.dll

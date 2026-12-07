@@ -1,0 +1,15 @@
+C:\Reme\EntregasADomicilioCNF\Data\bin\Release\net6.0\Data.deps.json
+C:\Reme\EntregasADomicilioCNF\Data\bin\Release\net6.0\Data.dll
+C:\Reme\EntregasADomicilioCNF\Data\bin\Release\net6.0\Data.pdb
+C:\Reme\EntregasADomicilioCNF\Data\bin\Release\net6.0\Models.dll
+C:\Reme\EntregasADomicilioCNF\Data\bin\Release\net6.0\Models.pdb
+C:\Reme\EntregasADomicilioCNF\Data\obj\Release\net6.0\Data.csproj.AssemblyReference.cache
+C:\Reme\EntregasADomicilioCNF\Data\obj\Release\net6.0\Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Reme\EntregasADomicilioCNF\Data\obj\Release\net6.0\Data.AssemblyInfoInputs.cache
+C:\Reme\EntregasADomicilioCNF\Data\obj\Release\net6.0\Data.AssemblyInfo.cs
+C:\Reme\EntregasADomicilioCNF\Data\obj\Release\net6.0\Data.csproj.CoreCompileInputs.cache
+C:\Reme\EntregasADomicilioCNF\Data\obj\Release\net6.0\Data.csproj.Up2Date
+C:\Reme\EntregasADomicilioCNF\Data\obj\Release\net6.0\Data.dll
+C:\Reme\EntregasADomicilioCNF\Data\obj\Release\net6.0\refint\Data.dll
+C:\Reme\EntregasADomicilioCNF\Data\obj\Release\net6.0\Data.pdb
+C:\Reme\EntregasADomicilioCNF\Data\obj\Release\net6.0\ref\Data.dll

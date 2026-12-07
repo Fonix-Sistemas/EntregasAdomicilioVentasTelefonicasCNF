@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Reme\\EntregasADomicilioCNF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5734BB25-8BC1-4155-950D-7D6536D5C0CD}|BLL\\BLL.csproj|c:\\reme\\entregasadomiciliocnf\\bll\\service\\entregasdomicilioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5734BB25-8BC1-4155-950D-7D6536D5C0CD}|BLL\\BLL.csproj|solutionrelative:bll\\service\\entregasdomicilioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2563622-61F8-43A4-8110-79E17D30303B}|API\\API.csproj|c:\\reme\\entregasadomiciliocnf\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2563622-61F8-43A4-8110-79E17D30303B}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2563622-61F8-43A4-8110-79E17D30303B}|API\\API.csproj|c:\\reme\\entregasadomiciliocnf\\api\\controllers\\entregasdomiciliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2563622-61F8-43A4-8110-79E17D30303B}|API\\API.csproj|solutionrelative:api\\controllers\\entregasdomiciliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2563622-61F8-43A4-8110-79E17D30303B}|API\\API.csproj|c:\\reme\\entregasadomiciliocnf\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2563622-61F8-43A4-8110-79E17D30303B}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F17990A-62DF-4ABC-A397-1D7B70FF67A7}|Models\\Models.csproj|c:\\reme\\entregasadomiciliocnf\\models\\entregasdomicilio\\pedidoreportelistresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F17990A-62DF-4ABC-A397-1D7B70FF67A7}|Models\\Models.csproj|solutionrelative:models\\entregasdomicilio\\pedidoreportelistresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F17990A-62DF-4ABC-A397-1D7B70FF67A7}|Models\\Models.csproj|c:\\reme\\entregasadomiciliocnf\\models\\entregasdomicilio\\pedidoreporteresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F17990A-62DF-4ABC-A397-1D7B70FF67A7}|Models\\Models.csproj|solutionrelative:models\\entregasdomicilio\\pedidoreporteresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5734BB25-8BC1-4155-950D-7D6536D5C0CD}|BLL\\BLL.csproj|c:\\reme\\entregasadomiciliocnf\\bll\\interface\\ientregasdomicilio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5734BB25-8BC1-4155-950D-7D6536D5C0CD}|BLL\\BLL.csproj|solutionrelative:bll\\interface\\ientregasdomicilio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F17990A-62DF-4ABC-A397-1D7B70FF67A7}|Models\\Models.csproj|c:\\reme\\entregasadomiciliocnf\\models\\formaspago\\solicitudesncdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F17990A-62DF-4ABC-A397-1D7B70FF67A7}|Models\\Models.csproj|solutionrelative:models\\formaspago\\solicitudesncdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Reme\\EntregasADomicilioCNF\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "C:\\Reme\\EntregasADomicilioCNF\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-01T05:02:29.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PedidoReporteResponseDTO.cs",
+              "DocumentMoniker": "C:\\Reme\\EntregasADomicilioCNF\\Models\\EntregasDomicilio\\PedidoReporteResponseDTO.cs",
+              "RelativeDocumentMoniker": "Models\\EntregasDomicilio\\PedidoReporteResponseDTO.cs",
+              "ToolTip": "C:\\Reme\\EntregasADomicilioCNF\\Models\\EntregasDomicilio\\PedidoReporteResponseDTO.cs",
+              "RelativeToolTip": "Models\\EntregasDomicilio\\PedidoReporteResponseDTO.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIAywBQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T17:51:32.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEntregasDomicilio.cs",
+              "DocumentMoniker": "C:\\Reme\\EntregasADomicilioCNF\\BLL\\Interface\\IEntregasDomicilio.cs",
+              "RelativeDocumentMoniker": "BLL\\Interface\\IEntregasDomicilio.cs",
+              "ToolTip": "C:\\Reme\\EntregasADomicilioCNF\\BLL\\Interface\\IEntregasDomicilio.cs",
+              "RelativeToolTip": "BLL\\Interface\\IEntregasDomicilio.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAABDwB4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:00:58.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EntregasDomicilioController.cs",
+              "DocumentMoniker": "C:\\Reme\\EntregasADomicilioCNF\\API\\Controllers\\EntregasDomicilioController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\EntregasDomicilioController.cs",
+              "ToolTip": "C:\\Reme\\EntregasADomicilioCNF\\API\\Controllers\\EntregasDomicilioController.cs",
+              "RelativeToolTip": "API\\Controllers\\EntregasDomicilioController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAUwF8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T06:01:14.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EntregasDomicilioService.cs",
+              "DocumentMoniker": "C:\\Reme\\EntregasADomicilioCNF\\BLL\\Service\\EntregasDomicilioService.cs",
+              "RelativeDocumentMoniker": "BLL\\Service\\EntregasDomicilioService.cs",
+              "ToolTip": "C:\\Reme\\EntregasADomicilioCNF\\BLL\\Service\\EntregasDomicilioService.cs",
+              "RelativeToolTip": "BLL\\Service\\EntregasDomicilioService.cs",
+              "ViewState": "AgIAALMCAAAAAAAAAAAnwL0CAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T07:30:36.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Reme\\EntregasADomicilioCNF\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "C:\\Reme\\EntregasADomicilioCNF\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-13T15:29:55.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PedidoReporteListResponseDTO.cs",
+              "DocumentMoniker": "C:\\Reme\\EntregasADomicilioCNF\\Models\\EntregasDomicilio\\PedidoReporteListResponseDTO.cs",
+              "RelativeDocumentMoniker": "Models\\EntregasDomicilio\\PedidoReporteListResponseDTO.cs",
+              "ToolTip": "C:\\Reme\\EntregasADomicilioCNF\\Models\\EntregasDomicilio\\PedidoReporteListResponseDTO.cs",
+              "RelativeToolTip": "Models\\EntregasDomicilio\\PedidoReporteListResponseDTO.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAABDwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T01:08:04.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SolicitudesNCDTO.cs",
+              "DocumentMoniker": "C:\\Reme\\EntregasADomicilioCNF\\Models\\FormasPago\\SolicitudesNCDTO.cs",
+              "RelativeDocumentMoniker": "Models\\FormasPago\\SolicitudesNCDTO.cs",
+              "ToolTip": "C:\\Reme\\EntregasADomicilioCNF\\Models\\FormasPago\\SolicitudesNCDTO.cs",
+              "RelativeToolTip": "Models\\FormasPago\\SolicitudesNCDTO.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIAywBkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:44:26.006Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

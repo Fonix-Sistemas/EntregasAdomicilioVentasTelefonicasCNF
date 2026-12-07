@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+.layout-topbar .layout-topbar-logo-container {
+    width: 40rem!important;
+}
